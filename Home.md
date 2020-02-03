@@ -11,3 +11,6 @@ Sorting|8|--|Datum|++|--
 -Score||-46|0|0|-36
 |||-31|0|68|-20
 The best concept selected is Design Idea 3
+
+Design NO|Objectives|Score Given|Justification
+---------|----------|-----------|-------------
