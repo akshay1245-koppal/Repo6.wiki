@@ -14,3 +14,20 @@ The best concept selected is Design Idea 3
 
 Design NO|Objectives|Score Given|Justification
 ---------|----------|-----------|-------------
+|1|Accuracy|10|Calculates rpm accurately here we are using Hall senser
+||Portability|-14|Portability is difficult compared to design idea 2 as ww are using rotatory belt and robotic arm
+||Use of standard parts|5|Here we are using more standard parts like robotic arm,Hall senser,buzzer(indicator),compared to design 2
+||Cost|-12|Cost will be more as we are using more number of standard parts
+||Ease of use|-4|Usage will be easy,but it can't replace next motor
+||Sorting|-16|Sorting can't be done because we are using rotatory belt
+|2|Accuracy|0|Taken as reference design
+||Portability|0|Taken as reference design
+||Use of standard parts|0|Taken as reference design
+||Cost|0|Taken as reference design
+||Ease of use|0|Taken as reference design
+
+
+
+
+
+
