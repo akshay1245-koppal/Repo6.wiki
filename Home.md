@@ -25,6 +25,9 @@ Design NO|Objectives|Score Given|Justification
 ||Use of standard parts|0|Taken as reference design
 ||Cost|0|Taken as reference design
 ||Ease of use|0|Taken as reference design
+|3|Accuracy|20|Calculates almost accurate rpm as we are holding up motor and sensers are used to calculate rpm
+||Probability|7|It can be easily movable compared to design idea 2 as we can fit wheels to conveyee belt
+||Use of standard parts|5|Servomotor,conveyee belt machine to hold the motor are used
 
 
 
